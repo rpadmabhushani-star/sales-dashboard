@@ -1,0 +1,20 @@
+@use '../styles/variables' as *;
+
+.empty {
+  padding: $space-lg;
+  text-align: center;
+  color: var(--color-muted);
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border);
+  border-radius: 8px;
+}
+
+.button {
+  padding: $space-sm $space-md;
+  font: inherit;
+  color: #fff;
+  background: var(--color-primary);
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}

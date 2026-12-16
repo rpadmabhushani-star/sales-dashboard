@@ -1,0 +1,25 @@
+@use '../styles/variables' as *;
+
+.skeleton {
+  display: grid;
+  gap: $space-md;
+}
+
+.block {
+  height: 6rem;
+  border-radius: 8px;
+  background: var(--color-border);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .block {
+    animation: none;
+  }
+}
